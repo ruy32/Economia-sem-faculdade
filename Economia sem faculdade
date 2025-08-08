@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Economia Sem Faculdade</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background-color: #f9f9f9; color: #333; }
+        header { background-color: #0b1f36; color: white; padding: 10px 20px; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        nav a:hover { color: #d4af37; }
+        .hero img { width: 100%; height: auto; display: block; }
+        section { padding: 20px; max-width: 900px; margin: auto; }
+        h1, h2 { color: #0b1f36; }
+        .book { border: 1px solid #ddd; padding: 15px; margin-bottom: 20px; background-color: white; }
+        .book a { color: #d4af37; font-weight: bold; }
+        footer { background-color: #0b1f36; color: white; text-align: center; padding: 10px; margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#livros">Livros</a>
+            <a href="#artigos">Artigos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <img src="data:image/jpeg;base64,INSIRA_AQUI_BASE64_DA_CAPA" alt="Economia Sem Faculdade">
+    </div>
+
+    <section id="sobre">
+        <h1>Sobre o Autor</h1>
+        <p>Ruy Paulo Mota, economista e investidor, dedica-se a ensinar economia e política de forma prática e acessível...</p>
+    </section>
+
+    <section id="livros">
+        <h2>Livros</h2>
+        <!-- Aqui entram as descrições de todos os livros enviados -->
+    </section>
+
+    <section id="artigos">
+        <h2>Artigos</h2>
+        <p>Em breve, conteúdos e análises sobre economia e política.</p>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Email: seuemail@exemplo.com</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Economia Sem Faculdade. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
+
+
+Código pronto para exibir a capa diretamente na página inicial usando base64 embutido — basta substituir INSIRA_AQUI_BASE64_DA_CAPA pelo código da sua imagem.
+
